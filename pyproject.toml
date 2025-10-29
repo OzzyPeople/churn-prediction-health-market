@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "churn prediction"
+version = "0.1.0"
+description = "prediction of churn"
+authors = ["Mikhail Ozernov <ozzygogogo@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{ include = "src" }]
+
+[tool.poetry.dependencies]
+python = "3.11.7"
+pandas = "^2.3"
+scikit-learn = "^1.5"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
